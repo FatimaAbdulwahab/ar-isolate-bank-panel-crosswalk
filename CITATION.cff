@@ -1,15 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this crosswalk, please cite it as below."
+type: dataset
 title: "CDC & FDA Antimicrobial Resistance Isolate Bank: Rapid Panel Target Crosswalk"
-version: "1.0.0"
-license: [MIT, CC-BY-4.0]
+version: "1.0.1"
+date-released: "2026-12-01"
+license: CC-BY-4.0
 repository-code: "https://github.com/FatimaAbdulwahab/ar-isolate-bank-panel-crosswalk"
 authors:
-  - family-names: Abdulwahab
-    given-names: Fatima
-    orcid: "https://orcid.org/0009-0008-2298-8386"
-    email: abdulwahabfatima43@gmail.com
+  - family-names: "Abdulwahab"
+    given-names: "Fatima"
     affiliation: "Independent Researcher, Dallas, Texas, USA"
+    orcid: "https://orcid.org/0009-0008-2298-8386"
 keywords:
   - antimicrobial resistance
   - AR Isolate Bank
@@ -18,10 +19,3 @@ keywords:
   - test verification
   - CLIA
   - AMRFinderPlus
-references:
-  - type: software
-    title: "U.S. Rapid Panel Resistance Marker Concordance Benchmark"
-    authors:
-      - family-names: Abdulwahab
-        given-names: Fatima
-    repository-code: "https://github.com/FatimaAbdulwahab/us-rapid-panel-amr-concordance"
